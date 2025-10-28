@@ -1,0 +1,8 @@
+*
+*/*
+*/*/*
+!.gitignore
+!Makefile
+!event_splitter.cpp
+!run_split_job.sh
+!splitter.sub
