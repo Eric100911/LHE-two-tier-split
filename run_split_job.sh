@@ -29,10 +29,11 @@ INPUT_CHUNK_EOS_PATH="${EOS_BASE_DIR}/intermediate_chunks/${INPUT_CHUNK_NAME}"
 LOCAL_INPUT_PATH="${SCRATCH_DIR}/${INPUT_CHUNK_NAME}"
 LOCAL_OUTPUT_DIR="${SCRATCH_DIR}/output/"
 
+
 FINAL_OUTPUT_EOS_DIR="${EOS_BASE_DIR}/final_events"
 
 # Create necessary local directories
-mkdir -p "${LOCAL_OUTPUT_DIR}" "${FINAL_OUTPUT_EOS_DIR}"
+mkdir -p "${LOCAL_OUTPUT_DIR}" "${LOCAL_OUTPUT_DIR}/$(printf "%05d" ${PROCESS_ID})/" "${FINAL_OUTPUT_EOS_DIR}"
 
 # --- 1. Stage-in: Copy input chunk from EOS ---
 echo "Staging in: Copying ${INPUT_CHUNK_EOS_PATH} to local disk..."

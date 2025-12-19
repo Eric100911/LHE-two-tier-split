@@ -30,7 +30,7 @@ FINAL_DIR := $(EOS_BASE_DIR)/final_events
 
 # Compiler
 CXX := g++
-CXXFLAGS := -std=c++17 -O3 -Wall
+CXXFLAGS := -std=c++11 -O3 -Wall -g
 
 # --- Targets ---
 .PHONY: all compile run_step1 submit_step2 clean setup
